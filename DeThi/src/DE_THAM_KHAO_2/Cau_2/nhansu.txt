@@ -1,0 +1,4 @@
+1,101,Nguyen Minh Anh,1995,Tim mach,10
+2,102,Tran Quang Minh,1998,15
+3,103,Le Minh Khang,1997,20
+1,104,Pham Thu Ha,1990,Noi khoa,20
